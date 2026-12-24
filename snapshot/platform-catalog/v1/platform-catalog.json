@@ -3,7 +3,9 @@
     "from_extension": [
       "akeda.slot.ready",
       "akeda.slot.resize",
-      "akeda.slot.close"
+      "akeda.slot.close",
+      "akeda.slot.save_file",
+      "akeda.slot.open_link"
     ],
     "to_extension": [
       "akeda.slot.launch",
